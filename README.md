@@ -5,8 +5,8 @@
 <h1 align="center">Strivo Local Server</h1>
 
 <p align="center">
-  A fast local web server for Windows. Build and test websites on your own PC with Apache, PHP, MySQL / MariaDB,
-  SSL and local domains, all from one clean panel.
+  <b>A free, fast local web server for Windows 10 and 11.</b> Build and test PHP websites on your own PC with Apache,
+  PHP, MySQL / MariaDB, phpMyAdmin, SSL and local domains, all from one clean panel.
 </p>
 
 <p align="center">
@@ -18,6 +18,13 @@
 ---
 
 ![Strivo dashboard](images/01-dashboard.png)
+
+## What is Strivo?
+
+Strivo Local Server is a **local development environment for Windows**: a localhost server for PHP, WordPress and
+Laravel developers, web designers and students. It installs Apache, PHP and MySQL / MariaDB with one setup, gives every
+site its own local domain with https, and lets each site use its own PHP version. If you use XAMPP, WampServer or
+Laragon, Strivo can import your sites and databases (it only copies them).
 
 ## Download
 
